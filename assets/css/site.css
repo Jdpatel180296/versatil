@@ -35,6 +35,7 @@ body {
 img {
   display: block;
   max-width: 100%;
+  height: auto;
 }
 a {
   color: inherit;
@@ -1306,7 +1307,7 @@ body:not(.es-mode) .es {
   color: var(--champagne);
   margin-top: 12px;
 }
-.footer h4 {
+.footer .foot-h {
   font-size: 10px;
   font-weight: 500;
   letter-spacing: 0.34em;
@@ -1342,7 +1343,7 @@ body:not(.es-mode) .es {
   font-size: 10px;
   letter-spacing: 0.24em;
   text-transform: uppercase;
-  color: rgba(242, 234, 216, 0.4);
+  color: rgba(242, 234, 216, 0.7);
 }
 .socials {
   display: flex;
